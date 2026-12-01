@@ -1,13 +1,13 @@
 name = "Open Parties and Claims"
-filename = "open-parties-and-claims-fabric-1.21.11-0.33.0.jar"
+filename = "open-parties-and-claims-fabric-1.21.11-0.34.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/gF3BGWvG/versions/X0LMxmt1/open-parties-and-claims-fabric-1.21.11-0.33.0.jar"
+url = "https://cdn.modrinth.com/data/gF3BGWvG/versions/urmFppqK/open-parties-and-claims-fabric-1.21.11-0.34.1.jar"
 hash-format = "sha512"
-hash = "624d7a78db7d36bd6c46239f5ed903b41e83ec7cc6f941630d2eec30ff29e8180c70e4799c8e741808f1467049a648e43fe74241d2f0ff1f821808a9a81e734b"
+hash = "02c867067cdd43498ff123882957f1eccf67ea52540b35284d91fdf9d3a28bc337aaeb57e4bf6b124a483d6b5d045be4eafbc4ca9f624e302043c7ffa78a7e04"
 
 [update]
 [update.modrinth]
 mod-id = "gF3BGWvG"
-version = "X0LMxmt1"
+version = "urmFppqK"

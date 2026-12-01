@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "32ccffb6a4a0b469ffcdc09727118aec54b10f732f8b1d647fc65b96183a972c"
+hash = "26fd9eaec026e051ad4f53e0907b923617e718aeef50a120ace91b0566d8c4eb"
 metafile = true
 
 [[files]]
@@ -302,7 +302,7 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "3f98b8818a028223e2f1fe07b0f4e1afa873aafa28770f6c7a275c57d2f50f15"
+hash = "dd781ae48bc61789adff38b1ccc2764b1f6f7207f63e2685480ea22c8555631a"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "175fad0cfd06f64bd9bc69158253d16813d3bb144356247d45c21426389d05e3"
+hash = "1195e0c6b17092ebbbc92be2f0f3cdf3f04a9ffd75eca582bdf551324b9a267d"
 metafile = true
 
 [[files]]
@@ -322,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "89a5e6578337ec9aea7469bfa236dc633dfe58d06dbff4090bb33b1d4a7a9c56"
+hash = "7aee5b875b3723d3030dd2fba7f786a5ac6bc2c09c87994619ef82924a21a706"
 metafile = true
 
 [[files]]
@@ -367,7 +367,7 @@ metafile = true
 
 [[files]]
 file = "mods/open-parties-and-claims.pw.toml"
-hash = "7d2451cd837cb6543f3bf13ef23ddf3d0361a96a60db0780ffc7c5481617feff"
+hash = "4132f7d6dc2324e1629d15dd6511a13c22342e95fbde55b9e0ed9c93e0ab6884"
 metafile = true
 
 [[files]]
@@ -412,7 +412,7 @@ metafile = true
 
 [[files]]
 file = "mods/servux.pw.toml"
-hash = "1d6c58f07dae51df08dd2142e8f61e9f96585a4e1e2baafc8b8d05d0616988e9"
+hash = "7c16e4d427b268ed5e96e9b65c3641a3c5ca77ad4fa5fae0dc1b94a5e6c87f70"
 metafile = true
 
 [[files]]
@@ -472,7 +472,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "5edd76687dda7b292c8c0d555c5b9b8e0f713715648d41286bcf37f4b1958798"
+hash = "9f10a1c619745184318d35e35ea9c404322a44a86cbcd2db06d6bfdb73d660fa"
 metafile = true
 
 [[files]]
