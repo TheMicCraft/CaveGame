@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "016c69f89745611f113d79424ab189145a0e7932fcf512ad6fe88a1374d022b1"
+hash = "50eefe22d819387d9b8422fc9d173fdfd547ad2736e57f453044def1a62fd813"
 metafile = true
 
 [[files]]
@@ -437,7 +437,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "605d4ac82209c93741fae80b5bc07cae82be0c348187aeb30cbba4809eb88268"
+hash = "e3e3f0682b5f1fcd32fc8dea2b6f7da7aca9dfcee5855bd76afd017051b247a3"
 metafile = true
 
 [[files]]
