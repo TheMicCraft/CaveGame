@@ -1,13 +1,13 @@
 name = "Essential Mod"
-filename = "Essential_1-5-2-1_fabric_1-21-11.jar"
+filename = "Essential_1-5-3_fabric_1-21-11.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/UuRJZQ97/Essential_1-5-2-1_fabric_1-21-11.jar"
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/V5kejaea/Essential_1-5-3_fabric_1-21-11.jar"
 hash-format = "sha512"
-hash = "e0f8e1f2877561e7c28a6dc1a24d89c57805061ea7e5569f7775406fae04d29e2bcc10dcc03c23a1489b5658fbec52d1a2e2eab59c905c903ebde52c4a84a782"
+hash = "a402bfacb6a4b5e076e779b5ada950c42045aa2efe4f451bce962111a1c10aafdf5d258da86631a9160eef9e90a67a9a51d3f9a8ec393da6768c21f710e4f4ac"
 
 [update]
 [update.modrinth]
 mod-id = "k2ZPuTBm"
-version = "UuRJZQ97"
+version = "V5kejaea"
