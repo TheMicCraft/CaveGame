@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/fallingleaves.pw.toml"
-hash = "c698766bdbac77ecb3ea9b9bb832cd625f6cf04f60fa0df851a5737bdffa8268"
+hash = "3b805c160e96c3ec7ab212570c607659cc61d6b09a4ded7aac5cdadb2e8d734e"
 metafile = true
 
 [[files]]
@@ -232,7 +232,7 @@ metafile = true
 
 [[files]]
 file = "mods/freecam.pw.toml"
-hash = "be0c2879ba082cc7eb6b168776fb66c29339f9f413730a4b75f93f9d2a5e0332"
+hash = "7738b78078e6f2d7748d6a3357cccfe4ec15146847be83bad2dd5d68f78c0700"
 metafile = true
 
 [[files]]
@@ -322,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "7aee5b875b3723d3030dd2fba7f786a5ac6bc2c09c87994619ef82924a21a706"
+hash = "59acdf859b296e3ddc2e2627601279ea9ec648803968094a25dd795afd5df9d4"
 metafile = true
 
 [[files]]
