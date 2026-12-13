@@ -32,7 +32,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "50eefe22d819387d9b8422fc9d173fdfd547ad2736e57f453044def1a62fd813"
+hash = "cfd4f430a077bb30bf09fb08597f0dff9dcad26edc184ae3ca6921046b906109"
 metafile = true
 
 [[files]]
@@ -427,7 +427,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "f388de17cb0abf1fe6d64b89c03914cbbe60327c6eb8eddc144ebb94a2c52fbb"
+hash = "a26c6b98fc0b7acc85eb375f9e0290d47f1a2044a16dde8df98337c2c50d33bd"
 metafile = true
 
 [[files]]
@@ -467,7 +467,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "0936cbea8eb6af3900de9552c9ea479512c190a003b11d994e44a4b6bd950816"
+hash = "b12b3a5c931461fc52f62e9a2616aa4f7fcc169669de42be2a1c4bc6894629a1"
 metafile = true
 
 [[files]]
