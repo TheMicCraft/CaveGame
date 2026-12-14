@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "b58b81c1eb2047eeb9b2362641be26163e0321f10e67fef952f84e42e9e2ad02"
+hash = "ce52667846fef0e70b8497a0a1bf94c28828689aed5fd0a1c1ab4e5a7819fa0a"
 metafile = true
 
 [[files]]
@@ -117,7 +117,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "a06ef129798265e0d7249426fb0ed5c506725b0460dc3dfdb975b8978480895e"
+hash = "1c4e3192b8771992a47800cf297db5cfb2618d00ce4efe216bbcbc4ef4f07115"
 metafile = true
 
 [[files]]
