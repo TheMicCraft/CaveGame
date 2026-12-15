@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "9cb9fbb7431ed58a8bb7bf25d1b9fcc8706fc57400db7acffef06e25971552fa"
+hash = "e54161378bec6b190aa9239faef55f85f52d8f83e088785ebb1d824617c678eb"
 metafile = true
 
 [[files]]
@@ -307,7 +307,7 @@ metafile = true
 
 [[files]]
 file = "mods/midnightlib.pw.toml"
-hash = "a6850edaa7067b19cc382078eea44f0509d32db17c2ef78a90b5b1ad9d3057ff"
+hash = "74057281209b64c17bddd52390f1f5ef0c97f839101b83ecbf113ddfa6ac28f6"
 metafile = true
 
 [[files]]
@@ -377,7 +377,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "75a158dfb967e78341deb566df52725e412bc7ed228a0e9b98e3ec942df0ff0b"
+hash = "723baeb5292f8cf8ea1fd6a53241fdf222ffa01ab360f8fe32ddd406a69627d6"
 metafile = true
 
 [[files]]
