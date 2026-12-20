@@ -92,7 +92,7 @@ metafile = true
 
 [[files]]
 file = "mods/carpet-tis-addition.pw.toml"
-hash = "ce52667846fef0e70b8497a0a1bf94c28828689aed5fd0a1c1ab4e5a7819fa0a"
+hash = "52ffdeed8266c938db68f9ef1e3b7c0dfc2e3beeb202153f08ef58e3a49aab17"
 metafile = true
 
 [[files]]
@@ -482,7 +482,7 @@ metafile = true
 
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
-hash = "62b351fa55e61a36efa5530ea2dcbbbf8662ac791e42656fc28cef6d6918e623"
+hash = "58ca89a133d8537a9dea0951a40217ee64a920f09ea0be6d59931a4efa3c73f2"
 metafile = true
 
 [[files]]
