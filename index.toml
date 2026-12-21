@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "52356c102ff09c2e3c5f78bb6afd9d5ac51cdbfd2fd0063dc35d02a3a857be68"
+hash = "078c4a833efc727cbb738625e3c0246a43684f372471e970becef45338cb04c8"
 metafile = true
 
 [[files]]
@@ -187,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "0b3b1b53b426bdb7a37aa78188760a41d524bc111eaa073b2afd1b916eff2202"
+hash = "5b713faa1e519384c27c63eb116af2f71775efde195d3e52da129e2b439e6a04"
 metafile = true
 
 [[files]]
@@ -382,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "c1248a05290a25430574bb5429189fd4dfe389bb7489b4b7f03b96094983d9b0"
+hash = "b351e40b154cfc12e6f2648975bfa03f53e930479f2869ad3a42ce65208a65bc"
 metafile = true
 
 [[files]]
@@ -467,7 +467,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakermore.pw.toml"
-hash = "b12b3a5c931461fc52f62e9a2616aa4f7fcc169669de42be2a1c4bc6894629a1"
+hash = "c470c39d317c154183b66d0fb610b0127a6468c1080286a8df29242b7af0e89d"
 metafile = true
 
 [[files]]
