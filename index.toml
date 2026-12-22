@@ -382,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "b351e40b154cfc12e6f2648975bfa03f53e930479f2869ad3a42ce65208a65bc"
+hash = "1a4b1f04a58ce28968d1d520af8682c0faacaf503cf684fff3423e5f02f57b72"
 metafile = true
 
 [[files]]
