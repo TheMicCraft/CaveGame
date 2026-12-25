@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/armor-hud.pw.toml"
-hash = "a298490e6edc74b793171be347c88a3e18f0268a253aded544f93cad4dcde624"
+hash = "2d559d37cbe19ff48fe07f0292f1ccbec6b324db3e1b800888e4adc7ea6f2528"
 metafile = true
 
 [[files]]
