@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "4a07fd6f3a67de6bd7b31f8242eaff94ae2f5ec0d7e7bdced7750cdc542ac64e"
+hash = "c58372c38be54324bce0c044f3aa0dc1e5254c74cf75a885aaf4344d46d61699"
 metafile = true
 
 [[files]]
@@ -247,7 +247,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "e54161378bec6b190aa9239faef55f85f52d8f83e088785ebb1d824617c678eb"
+hash = "9cd14bfa7821a85e4a352a5b0babf5dca9fdc194409f07af41c1a09e328d3390"
 metafile = true
 
 [[files]]
@@ -262,7 +262,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-scroller.pw.toml"
-hash = "b7c3501741e1470e0955419d4b629042e67cbb09e8cda5f08fe403e5b1c69b5a"
+hash = "5f232863b54bb12967a909758ac4480feca2da04b853ae55b960e181bcfdfe53"
 metafile = true
 
 [[files]]
@@ -282,7 +282,7 @@ metafile = true
 
 [[files]]
 file = "mods/litematica.pw.toml"
-hash = "26fd9eaec026e051ad4f53e0907b923617e718aeef50a120ace91b0566d8c4eb"
+hash = "6dd693fd329d721acfea5a31e80b99b3576a3901c26ed4e8ae7a8f70388fbd49"
 metafile = true
 
 [[files]]
@@ -302,7 +302,7 @@ metafile = true
 
 [[files]]
 file = "mods/malilib.pw.toml"
-hash = "dd781ae48bc61789adff38b1ccc2764b1f6f7207f63e2685480ea22c8555631a"
+hash = "db968c1f783f1c2967e9ed718db0d17b4b365b65cda270f21c15aa89c4d22c31"
 metafile = true
 
 [[files]]
@@ -312,7 +312,7 @@ metafile = true
 
 [[files]]
 file = "mods/minihud.pw.toml"
-hash = "1195e0c6b17092ebbbc92be2f0f3cdf3f04a9ffd75eca582bdf551324b9a267d"
+hash = "a272bca380b8b7c020c24a20a5f8fbdf5424fe2b57bb0f8a51feb15f459b4259"
 metafile = true
 
 [[files]]
@@ -472,7 +472,7 @@ metafile = true
 
 [[files]]
 file = "mods/tweakeroo.pw.toml"
-hash = "9f10a1c619745184318d35e35ea9c404322a44a86cbcd2db06d6bfdb73d660fa"
+hash = "92a1ee84b5b0f66eb10d9095787207d404f73804102e1d244209413d7b054a55"
 metafile = true
 
 [[files]]
