@@ -62,7 +62,7 @@ metafile = true
 
 [[files]]
 file = "mods/blur-plus.pw.toml"
-hash = "64eda5dcdc6c890daf1a4b3aab559b93bd5d3a41c30d40d32698764517e67650"
+hash = "1a292c5d9ac2d12cd8d5bb0c9715881f685b5dca032fd2200d7092777d1451cf"
 metafile = true
 
 [[files]]
